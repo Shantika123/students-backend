@@ -62,7 +62,7 @@ Username: username
 Password: yourpassword
 ```
 
-## ▶️ Running the Application
+## Running the Application
 
 Start the development server:
 
