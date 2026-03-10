@@ -1,7 +1,7 @@
 
 # Students Table  Backend API
 
-A backend REST API built using **NestJS**, **TypeScript**, and **TypeORM** to manage student records.
+A backend REST API built using **NestJS** and **TypeScript** to manage student records.
 This project demonstrates a modular backend architecture with controllers, services, and entities.
 
 ---
